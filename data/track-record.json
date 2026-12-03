@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796176417536,
+  "updatedAt": 1796280591412,
   "box": {
     "total": 0,
     "open": 0,
@@ -9,11 +9,11 @@
     "winRate": 0,
     "sumR": 0,
     "byStrategy": {},
-    "updatedAt": 1796176417536
+    "updatedAt": 1796280591411
   },
   "ict": {
-    "total": 122,
-    "open": 0,
+    "total": 123,
+    "open": 1,
     "closed": 122,
     "wins": 45,
     "losses": 45,
@@ -21,8 +21,8 @@
     "sumR": -12.8,
     "byStrategy": {
       "ICT": {
-        "total": 122,
-        "open": 0,
+        "total": 123,
+        "open": 1,
         "wins": 45,
         "losses": 45,
         "sumR": -12.8,
@@ -30,9 +30,27 @@
         "avgR": -0.14
       }
     },
-    "updatedAt": 1796176417536
+    "updatedAt": 1796280591412
   },
   "recent": [
+    {
+      "id": "ICT:US100:1796220000",
+      "strategy": "ICT",
+      "epic": "US100",
+      "name": "US100",
+      "dir": "LONG",
+      "entry": 27422.3,
+      "sl": 27310.19,
+      "tp1": 27534.41,
+      "tp2": 27646.52,
+      "confidence": 85,
+      "openedAt": 1796220000,
+      "status": "open",
+      "rMultiple": null,
+      "hitTP1": false,
+      "closedAt": null,
+      "confluence": false
+    },
     {
       "id": "ICT:GOLD:1795802700",
       "strategy": "ICT",
@@ -463,24 +481,6 @@
       "rMultiple": 1.48,
       "hitTP1": true,
       "closedAt": 1790863200,
-      "confluence": false
-    },
-    {
-      "id": "ICT:US100:1790596800",
-      "strategy": "ICT",
-      "epic": "US100",
-      "name": "US100",
-      "dir": "LONG",
-      "entry": 30336.3,
-      "sl": 30328.23,
-      "tp1": 30344.37,
-      "tp2": 30352.44,
-      "confidence": 60,
-      "openedAt": 1790596800,
-      "status": "win",
-      "rMultiple": 1.48,
-      "hitTP1": true,
-      "closedAt": 1790597700,
       "confluence": false
     }
   ]
