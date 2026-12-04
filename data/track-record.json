@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796280591412,
+  "updatedAt": 1796394998751,
   "box": {
     "total": 0,
     "open": 0,
@@ -9,30 +9,48 @@
     "winRate": 0,
     "sumR": 0,
     "byStrategy": {},
-    "updatedAt": 1796280591411
+    "updatedAt": 1796394998750
   },
   "ict": {
-    "total": 123,
+    "total": 124,
     "open": 1,
-    "closed": 122,
+    "closed": 123,
     "wins": 45,
-    "losses": 45,
-    "winRate": 0.5,
-    "sumR": -12.8,
+    "losses": 46,
+    "winRate": 0.49,
+    "sumR": -13.82,
     "byStrategy": {
       "ICT": {
-        "total": 123,
+        "total": 124,
         "open": 1,
         "wins": 45,
-        "losses": 45,
-        "sumR": -12.8,
-        "winRate": 0.5,
-        "avgR": -0.14
+        "losses": 46,
+        "sumR": -13.82,
+        "winRate": 0.49,
+        "avgR": -0.15
       }
     },
-    "updatedAt": 1796280591412
+    "updatedAt": 1796394998751
   },
   "recent": [
+    {
+      "id": "ICT:GBPUSD:1796373900",
+      "strategy": "ICT",
+      "epic": "GBPUSD",
+      "name": "GBPUSD",
+      "dir": "SHORT",
+      "entry": 1.29,
+      "sl": 1.3,
+      "tp1": 1.29,
+      "tp2": 1.29,
+      "confidence": 65,
+      "openedAt": 1796373900,
+      "status": "open",
+      "rMultiple": null,
+      "hitTP1": false,
+      "closedAt": null,
+      "confluence": false
+    },
     {
       "id": "ICT:US100:1796220000",
       "strategy": "ICT",
@@ -45,10 +63,10 @@
       "tp2": 27646.52,
       "confidence": 85,
       "openedAt": 1796220000,
-      "status": "open",
-      "rMultiple": null,
+      "status": "loss",
+      "rMultiple": -1.02,
       "hitTP1": false,
-      "closedAt": null,
+      "closedAt": 1796221800,
       "confluence": false
     },
     {
@@ -463,24 +481,6 @@
       "rMultiple": -1.02,
       "hitTP1": false,
       "closedAt": 1791034200,
-      "confluence": false
-    },
-    {
-      "id": "ICT:GOLD:1790862300",
-      "strategy": "ICT",
-      "epic": "GOLD",
-      "name": "GOLD",
-      "dir": "SHORT",
-      "entry": 4163.43,
-      "sl": 4166.63,
-      "tp1": 4160.23,
-      "tp2": 4157.03,
-      "confidence": 75,
-      "openedAt": 1790862300,
-      "status": "win",
-      "rMultiple": 1.48,
-      "hitTP1": true,
-      "closedAt": 1790863200,
       "confluence": false
     }
   ]
