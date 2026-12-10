@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796848034221,
+  "updatedAt": 1796941035995,
   "box": {
     "total": 0,
     "open": 0,
@@ -9,7 +9,7 @@
     "winRate": 0,
     "sumR": 0,
     "byStrategy": {},
-    "updatedAt": 1796848034221
+    "updatedAt": 1796941035995
   },
   "ict": {
     "total": 124,
@@ -30,7 +30,7 @@
         "avgR": -0.16
       }
     },
-    "updatedAt": 1796848034221
+    "updatedAt": 1796941035995
   },
   "recent": [
     {
