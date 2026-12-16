@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797386897147,
+  "updatedAt": 1797440272569,
   "box": {
     "total": 0,
     "open": 0,
@@ -9,11 +9,11 @@
     "winRate": 0,
     "sumR": 0,
     "byStrategy": {},
-    "updatedAt": 1797386897147
+    "updatedAt": 1797440272569
   },
   "ict": {
-    "total": 124,
-    "open": 0,
+    "total": 125,
+    "open": 1,
     "closed": 124,
     "wins": 45,
     "losses": 47,
@@ -21,8 +21,8 @@
     "sumR": -14.84,
     "byStrategy": {
       "ICT": {
-        "total": 124,
-        "open": 0,
+        "total": 125,
+        "open": 1,
         "wins": 45,
         "losses": 47,
         "sumR": -14.84,
@@ -30,9 +30,27 @@
         "avgR": -0.16
       }
     },
-    "updatedAt": 1797386897147
+    "updatedAt": 1797440272569
   },
   "recent": [
+    {
+      "id": "ICT:GBPUSD:1797428700",
+      "strategy": "ICT",
+      "epic": "GBPUSD",
+      "name": "GBPUSD",
+      "dir": "LONG",
+      "entry": 1.28,
+      "sl": 1.28,
+      "tp1": 1.28,
+      "tp2": 1.28,
+      "confidence": 50,
+      "openedAt": 1797428700,
+      "status": "open",
+      "rMultiple": null,
+      "hitTP1": false,
+      "closedAt": null,
+      "confluence": false
+    },
     {
       "id": "ICT:GBPUSD:1796373900",
       "strategy": "ICT",
@@ -463,24 +481,6 @@
       "rMultiple": -1.02,
       "hitTP1": false,
       "closedAt": 1791205200,
-      "confluence": false
-    },
-    {
-      "id": "ICT:BTCUSD:1790967600",
-      "strategy": "ICT",
-      "epic": "BTCUSD",
-      "name": "BTCUSD",
-      "dir": "SHORT",
-      "entry": 84169.6,
-      "sl": 84937.08,
-      "tp1": 83402.12,
-      "tp2": 82634.63,
-      "confidence": 75,
-      "openedAt": 1790967600,
-      "status": "loss",
-      "rMultiple": -1.02,
-      "hitTP1": false,
-      "closedAt": 1791034200,
       "confluence": false
     }
   ]
