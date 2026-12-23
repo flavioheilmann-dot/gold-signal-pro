@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797947242122,
+  "updatedAt": 1798032552902,
   "box": {
     "total": 0,
     "open": 0,
@@ -9,11 +9,11 @@
     "winRate": 0,
     "sumR": 0,
     "byStrategy": {},
-    "updatedAt": 1797947242122
+    "updatedAt": 1798032552902
   },
   "ict": {
-    "total": 126,
-    "open": 1,
+    "total": 127,
+    "open": 2,
     "closed": 125,
     "wins": 45,
     "losses": 47,
@@ -21,8 +21,8 @@
     "sumR": -14.84,
     "byStrategy": {
       "ICT": {
-        "total": 126,
-        "open": 1,
+        "total": 127,
+        "open": 2,
         "wins": 45,
         "losses": 47,
         "sumR": -14.84,
@@ -30,9 +30,27 @@
         "avgR": -0.16
       }
     },
-    "updatedAt": 1797947242122
+    "updatedAt": 1798032552902
   },
   "recent": [
+    {
+      "id": "ICT:GOLD:1798020900",
+      "strategy": "ICT",
+      "epic": "GOLD",
+      "name": "GOLD",
+      "dir": "LONG",
+      "entry": 3607.44,
+      "sl": 3601.57,
+      "tp1": 3613.31,
+      "tp2": 3619.19,
+      "confidence": 60,
+      "openedAt": 1798020900,
+      "status": "open",
+      "rMultiple": null,
+      "hitTP1": false,
+      "closedAt": null,
+      "confluence": false
+    },
     {
       "id": "ICT:GBPUSD:1797837300",
       "strategy": "ICT",
@@ -463,24 +481,6 @@
       "rMultiple": -1.02,
       "hitTP1": false,
       "closedAt": 1791832500,
-      "confluence": false
-    },
-    {
-      "id": "ICT:GOLD:1791298800",
-      "strategy": "ICT",
-      "epic": "GOLD",
-      "name": "GOLD",
-      "dir": "LONG",
-      "entry": 4163.05,
-      "sl": 4148.97,
-      "tp1": 4177.13,
-      "tp2": 4191.21,
-      "confidence": 60,
-      "openedAt": 1791298800,
-      "status": "win",
-      "rMultiple": 0.48,
-      "hitTP1": true,
-      "closedAt": 1791299700,
       "confluence": false
     }
   ]
