@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798376220283,
+  "updatedAt": 1798473926794,
   "box": {
     "total": 0,
     "open": 0,
@@ -9,12 +9,12 @@
     "winRate": 0,
     "sumR": 0,
     "byStrategy": {},
-    "updatedAt": 1798376220283
+    "updatedAt": 1798473926793
   },
   "ict": {
     "total": 128,
-    "open": 1,
-    "closed": 127,
+    "open": 0,
+    "closed": 128,
     "wins": 45,
     "losses": 48,
     "winRate": 0.48,
@@ -22,7 +22,7 @@
     "byStrategy": {
       "ICT": {
         "total": 128,
-        "open": 1,
+        "open": 0,
         "wins": 45,
         "losses": 48,
         "sumR": -15.86,
@@ -30,7 +30,7 @@
         "avgR": -0.17
       }
     },
-    "updatedAt": 1798376220283
+    "updatedAt": 1798473926794
   },
   "recent": [
     {
@@ -45,10 +45,10 @@
       "tp2": 1.27,
       "confidence": 50,
       "openedAt": 1798102800,
-      "status": "open",
-      "rMultiple": null,
+      "status": "breakeven",
+      "rMultiple": 0,
       "hitTP1": false,
-      "closedAt": null,
+      "closedAt": 1798383143,
       "confluence": false
     },
     {
